@@ -129,7 +129,7 @@ word"><br/><br/></span></div>
 ```
 
 ## OUTPUT:
-![alt text](exp6.jpeg)
+<img width="1042" height="590" alt="{82A93B24-0776-4207-BEF6-00F788EECB14}" src="https://github.com/user-attachments/assets/0a1c70d7-022d-4dda-a4b6-57b7e5e4d5f9" />
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
